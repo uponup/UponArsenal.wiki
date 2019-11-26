@@ -44,7 +44,7 @@
 2）然后设置本机号码的Condition Call Forwarding为购买的号码；<br>
 3）理论上所有添加进系统blockList的号码，都将会转接到购买的号码
 
-友情链接：[FCC的官方页面](https://www.fcc.gov/consumers) _ [YouMail]()  
+友情链接：[FCC的官方页面](https://www.fcc.gov/consumers) _ [YouMail](https://support.youmail.com/hc/en-us)  
 美国运营商： <u>AT&T</u>  <u>Sprint</u>  <u>T-Mobile</u> <u>Verizon</u> <u>MetroPCS</u> <u>Straight Talk</u>  
 类似竞品：[TrapCall](https://support.trapcall.com/hc/en-us)
 
