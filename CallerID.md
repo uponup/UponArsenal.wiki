@@ -52,10 +52,13 @@
 # TrueCaller
 
 ### 我们数据库中所有的spam类别：
->Abandoned Calls<br>
-Autodialed Live Voice Call<br>
-Email<br>
-Live Voice<br>
-None<br>
-Prerecorded Voice<br>
-Text Message<br>
+- Abandoned Calls<br>
+* Autodialed Live Voice Call<br>
+* Email<br>
+* Live Voice<br>
+* None<br>
+* Prerecorded Voice<br>
+* Text Message<br>
+
+打标签  
+上报次数
